@@ -1,0 +1,2 @@
+Dec 30 23:02:41 kali sudo[5375]: pam_unix(sudo:auth): authentication failure; logname=kali uid=1000 euid=0 tty=/dev/pts/0 ruser=kali rhost=  user=kali
+Dec 30 23:02:51 kali sudo[5375]:     kali : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=ls/root
